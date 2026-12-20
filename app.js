@@ -73,9 +73,16 @@
     return '<div class="slot"><p class="tag">Picture coming soon</p><p class="scene">' + esc(p.alt || '') + '</p>' +
       (story.charsheet ? '<button type="button" class="copybtn" data-prompt-for="' + story.parts.indexOf(p) + '">Copy picture prompt</button>' : '') + '</div>';
   }
+  function sourcesHtml(story){
+    if (!story.sources || !story.sources.length) return '';
+    return '<div class="sources"><h3>Sources</h3><ul>' + story.sources.map(function(s){
+      var t = s.url ? '<a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.title) + '</a>' : '<b>' + esc(s.title) + '</b>';
+      return '<li>' + t + (s.note ? '<span> ' + esc(s.note) + '</span>' : '') + '</li>';
+    }).join('') + '</ul></div>';
+  }
   function partHtml(story, i){
     if (i >= story.parts.length){
-      return '<article class="part" id="part-end" data-i="' + i + '"><div class="pbody"><span class="pnum">The end</span><h2>Wrap-up</h2>' + story.end + '</div></article>';
+      return '<article class="part" id="part-end" data-i="' + i + '"><div class="pbody"><span class="pnum">The end</span><h2>Wrap-up</h2>' + story.end + sourcesHtml(story) + '</div></article>';
     }
     var p = story.parts[i];
     return '<article class="part" id="part-' + i + '" data-i="' + i + '">' + artHtml(story, p) +
@@ -103,8 +110,11 @@
       (canSpeak ? '<button type="button" class="listen" id="listenBtn" aria-pressed="false">Listen</button>' : '') +
       '</div></details></aside>';
   }
+  var lastStoryId = null;
   function renderReader(story, idx){
     stopSpeech();
+    var sameStory = lastStoryId === story.id;
+    lastStoryId = story.id;
     var one = state.mode === 'one';
     var body = '';
     if (one){
@@ -125,7 +135,12 @@
     app.innerHTML = '<div class="reader">' + sideHtml(story, idx) + '<main class="content" id="content" style="--rs:' + SIZES[state.size] + 'px">' +
       '<div class="storytitle"><p class="eyebrow">' + esc(story.source) + '</p><h1>' + esc(story.title) + '</h1><p>' + esc(story.intro) + '</p></div>' + body + '</main></div>';
     bindReader(story, idx);
-    if (one) window.scrollTo(0, 0);
+    if (one){
+      /* moving between parts of the same story: land on the new part, not the page top */
+      var first = app.querySelector('article.part');
+      if (sameStory && first) first.scrollIntoView({ block: 'start' });
+      else window.scrollTo(0, 0);
+    }
   }
 
   function bindReader(story, idx){

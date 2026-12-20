@@ -115,6 +115,7 @@
   .copybtn:hover{background:var(--accent);color:var(--moral-fg);}
   .pbody{padding:16px 22px 24px;display:flex;flex-direction:column;gap:10px;}
   .pbody p{margin:0;}
+  .ptext{display:flex;flex-direction:column;gap:10px;}
   .pnum{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--warm);}
   .chip{align-self:flex-start;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--warm);border:1px solid var(--line);border-radius:999px;padding:3px 12px;background:var(--bg);}
   .pbody h2{font-family:var(--font-display);font-weight:700;font-size:1.45em;line-height:1.15;margin:0;color:var(--accent);text-wrap:balance;}
@@ -154,7 +155,7 @@
   .qs{margin:0;padding-left:24px;display:flex;flex-direction:column;gap:8px;}
   .qs li::marker{color:var(--warm);font-weight:700;}
   .checks{display:flex;flex-direction:column;gap:8px;}
-  .check{display:flex;gap:12px;align-items:flex-start;cursor:pointer;padding:9px 12px;border:1px solid var(--line);border-radius:14px;background:var(--surface);}
+  .check{display:flex;gap:12px;align-items:flex-start;padding:9px 12px;border:1px solid var(--line);border-radius:14px;background:var(--surface);}
   .check input{width:24px;height:24px;margin:2px 0 0;accent-color:var(--warm);flex:none;}
   .check span{min-width:0;font-size:.92em;}
   .check:has(input:checked){background:var(--gold-soft);border-color:var(--gold);}
@@ -169,6 +170,11 @@
   .mantra .sa{font-family:var(--font-sa);font-size:1.5em;line-height:1.6;margin:0;}
   .mantra .tr{font-family:var(--font-display);font-size:1.15em;margin:0;font-weight:500;}
   .mantra .mean{margin:8px 0 0;font-size:.9em;}
+  .sources{border-top:1px solid var(--line);padding-top:12px;margin-top:6px;}
+  .sources h3{font-family:var(--font-display);font-size:1.1em;margin:0 0 6px;color:var(--accent);}
+  .sources ul{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px;font-size:.8em;color:var(--ink-soft);}
+  .sources a{color:var(--accent);font-weight:700;overflow-wrap:anywhere;}
+  .sources li span{display:block;}
   .pager{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:4px 0 0;}
   .pager .btn{flex:0 0 auto;min-width:120px;font-size:16px;padding:11px 18px;}
   .dots{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;flex:1;min-width:0;}

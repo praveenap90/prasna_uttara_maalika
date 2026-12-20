@@ -17,9 +17,9 @@ To update the site later, upload the changed files to the same repository and co
 
 - `index.html`: the page and its styles.
 - `app.js`: the story shelf and the reader.
-- `data/stories.js`: all story text, one entry per story.
+- `data/stories.js`: all story text and sources, one entry per story.
 - `images/`: the pictures, one folder per story.
 
 ## Adding a story
 
-Add an entry to `data/stories.js` (copy an existing one), put its pictures in a new folder under `images/`, and upload both. A part without a picture shows "Picture coming soon".
+Add an entry to `data/stories.js` (copy an existing one), put its pictures in a new folder under `images/`, and upload both. A part without a picture shows "Picture coming soon". Each story can list its `sources`, which appear on the last page.
