@@ -74,7 +74,13 @@ window.STORIES=[
     "alt": "Arjuna smiles beside Krishna. A pink lotus and a small happy puppy sit in front of them."
    }
   ],
-  "end": "<div class=\"moral\">\n<p class=\"tag\">Moral</p>\n<p>Love is the closest way to God. The people God loves most are kind, calm, friendly and forgiving.</p>\n</div><div class=\"row2\">\n<div class=\"box\">\n<p class=\"ref\">A little shloka to say together · Chapter 12, verse 13</p>\n<p class=\"sanskrit\" lang=\"sa\">अद्वेष्टा सर्वभूतानां मैत्रः करुण एव च ।</p>\n<p class=\"translit\">adveṣṭā sarva-bhūtānāṃ maitraḥ karuṇa eva ca</p>\n<p class=\"meaning\">Not hating anyone. Friendly. Kind.</p>\n</div>\n<div class=\"box\">\n<h3>Talk about it</h3>\n<ol class=\"qs\">\n<li>Why is it easier to hug a friend than to hug the wind?</li>\n<li>What does your puppy mind do when it wanders? How can you call it back?</li>\n<li>What did Meena do when her sandcastle fell down? What would you do?</li>\n</ol>\n</div>\n</div><div class=\"box\">\n<h3>Try it today</h3>\n<div class=\"checks\">\n<label class=\"check\" for=\"t1\"><input id=\"t1\" type=\"checkbox\"/><span>Say hello to someone new and be friendly.</span></label>\n<label class=\"check\" for=\"t2\"><input id=\"t2\" type=\"checkbox\"/><span>Share something you really like.</span></label>\n<label class=\"check\" for=\"t3\"><input id=\"t3\" type=\"checkbox\"/><span>Say \"It's okay\" when someone has an accident.</span></label>\n<label class=\"check\" for=\"t4\"><input id=\"t4\" type=\"checkbox\"/><span>Take one big, slow breath when you feel grumpy.</span></label>\n</div>\n<p class=\"tally\" id=\"tally\">Tick the ones you tried. Every one counts.</p>\n</div>"
+  "end": "<div class=\"moral\">\n<p class=\"tag\">Moral</p>\n<p>Love is the closest way to God. The people God loves most are kind, calm, friendly and forgiving.</p>\n</div><div class=\"row2\">\n<div class=\"box\">\n<p class=\"ref\">A little shloka to say together · Chapter 12, verse 13</p>\n<p class=\"sanskrit\" lang=\"sa\">अद्वेष्टा सर्वभूतानां मैत्रः करुण एव च ।</p>\n<p class=\"translit\">adveṣṭā sarva-bhūtānāṃ maitraḥ karuṇa eva ca</p>\n<p class=\"meaning\">Not hating anyone. Friendly. Kind.</p>\n</div>\n<div class=\"box\">\n<h3>Talk about it</h3>\n<ol class=\"qs\">\n<li>Why is it easier to hug a friend than to hug the wind?</li>\n<li>What does your puppy mind do when it wanders? How can you call it back?</li>\n<li>What did Meena do when her sandcastle fell down? What would you do?</li>\n</ol>\n</div>\n</div><div class=\"box\">\n<h3>Try it today</h3>\n<div class=\"checks\">\n<div class=\"check\"><span>Say hello to someone new and be friendly.</span></div>\n<div class=\"check\"><span>Share something you really like.</span></div>\n<div class=\"check\"><span>Say \"It's okay\" when someone has an accident.</span></div>\n<div class=\"check\"><span>Take one big, slow breath when you feel grumpy.</span></div>\n</div>\n\n</div>",
+  "sources": [
+   {
+    "title": "Bhagavad Gita, Chapter 12 (Bhakti Yoga)",
+    "note": "Verses 12.2, 12.5, 12.8 to 12.11 and 12.13 to 12.19, retold simply for young children. The sandcastle story with Meena and Ravi is an everyday example made up to show those verses."
+   }
+  ]
  },
  {
   "id": "gita-2",
@@ -151,7 +157,13 @@ window.STORIES=[
     "img": "images/gita-2/8.jpg"
    }
   ],
-  "end": "<div class=\"moral\">\n<p class=\"tag\">Moral</p>\n<p>The real you is a shining light that is always safe. Feelings pass, so do your best, stay calm and keep going.</p>\n</div><div class=\"row2\">\n<div class=\"box\">\n<p class=\"ref\">Two little shlokas to say together</p>\n<p class=\"sanskrit\" lang=\"sa\">कर्मण्येवाधिकारस्ते मा फलेषु कदाचन ।</p>\n<p class=\"translit\">karmaṇyēvādhikārastē mā phalēṣu kadāchana</p>\n<p class=\"meaning\">Do your best. Do not worry about the prize. <span class=\"ref\">(2.47)</span></p>\n<div class=\"gap\"></div>\n<p class=\"sanskrit\" lang=\"sa\">नैनं छिन्दन्ति शस्त्राणि नैनं दहति पावकः ।</p>\n<p class=\"translit\">nainaṃ chindanti śastrāṇi nainaṃ dahati pāvakaḥ</p>\n<p class=\"meaning\">Nothing can cut the shining light inside. Fire cannot burn it. <span class=\"ref\">(2.23)</span></p>\n</div>\n<div class=\"box\">\n<h3>Talk about it</h3>\n<ol class=\"qs\">\n<li>What did Krishna say is inside you that is always safe?</li>\n<li>How is a feeling like the weather?</li>\n<li>What can you do when things feel too loud? Show the turtle trick.</li>\n<li>What does it mean to do your best and let go of the prize?</li>\n</ol>\n</div>\n</div><div class=\"box\">\n<h3>Try it today</h3>\n<div class=\"checks\">\n<label class=\"check\" for=\"t1\"><input id=\"t1\" type=\"checkbox\"/><span>Do the turtle trick: three slow breaths when you feel upset.</span></label>\n<label class=\"check\" for=\"t2\"><input id=\"t2\" type=\"checkbox\"/><span>Tell someone when your tummy feels wobbly.</span></label>\n<label class=\"check\" for=\"t3\"><input id=\"t3\" type=\"checkbox\"/><span>Name your feeling like weather: sunny, rainy or stormy.</span></label>\n<label class=\"check\" for=\"t4\"><input id=\"t4\" type=\"checkbox\"/><span>Do one thing as your very best, without worrying about winning.</span></label>\n</div>\n<p class=\"tally\" id=\"tally\">Tick the ones you tried. Every one counts.</p>\n</div>"
+  "end": "<div class=\"moral\">\n<p class=\"tag\">Moral</p>\n<p>The real you is a shining light that is always safe. Feelings pass, so do your best, stay calm and keep going.</p>\n</div><div class=\"row2\">\n<div class=\"box\">\n<p class=\"ref\">Two little shlokas to say together</p>\n<p class=\"sanskrit\" lang=\"sa\">कर्मण्येवाधिकारस्ते मा फलेषु कदाचन ।</p>\n<p class=\"translit\">karmaṇyēvādhikārastē mā phalēṣu kadāchana</p>\n<p class=\"meaning\">Do your best. Do not worry about the prize. <span class=\"ref\">(2.47)</span></p>\n<div class=\"gap\"></div>\n<p class=\"sanskrit\" lang=\"sa\">नैनं छिन्दन्ति शस्त्राणि नैनं दहति पावकः ।</p>\n<p class=\"translit\">nainaṃ chindanti śastrāṇi nainaṃ dahati pāvakaḥ</p>\n<p class=\"meaning\">Nothing can cut the shining light inside. Fire cannot burn it. <span class=\"ref\">(2.23)</span></p>\n</div>\n<div class=\"box\">\n<h3>Talk about it</h3>\n<ol class=\"qs\">\n<li>What did Krishna say is inside you that is always safe?</li>\n<li>How is a feeling like the weather?</li>\n<li>What can you do when things feel too loud? Show the turtle trick.</li>\n<li>What does it mean to do your best and let go of the prize?</li>\n</ol>\n</div>\n</div><div class=\"box\">\n<h3>Try it today</h3>\n<div class=\"checks\">\n<div class=\"check\"><span>Do the turtle trick: three slow breaths when you feel upset.</span></div>\n<div class=\"check\"><span>Tell someone when your tummy feels wobbly.</span></div>\n<div class=\"check\"><span>Name your feeling like weather: sunny, rainy or stormy.</span></div>\n<div class=\"check\"><span>Do one thing as your very best, without worrying about winning.</span></div>\n</div>\n\n</div>",
+  "sources": [
+   {
+    "title": "Bhagavad Gita, Chapter 2 (Sankhya Yoga)",
+    "note": "Verses 2.1 to 2.10, 2.12 to 2.14, 2.20, 2.22, 2.23, 2.47, 2.48, 2.58 and 2.70, retold simply for young children. The seed-planting and weather examples are everyday pictures made up to explain the verses. The note for grown-ups at the end of Part 8 explains what was left out."
+   }
+  ]
  },
  {
   "id": "mooshika",
@@ -184,18 +196,16 @@ window.STORIES=[
     "chip": "Ekadanta · Pride",
     "title": "The \"I'm the best!\" asura",
     "html": "<p>\"Tonight's asura,\" said Mooshika, \"was named Madasura. Mada means being so full of yourself that you feel dizzy.\"</p>\n<p>Madasura loved a drink that made him giddy and boastful. His uncle Shukracharya taught him a powerful mantra, and he prayed to the goddess for a thousand years. She gave him special powers. Now Madasura shouted to everyone, \"I'm the strongest in all the worlds!\"</p>\n<p>The gods asked Sage Sanat Kumara for help. \"Call Ekadanta,\" he said, \"the one with a single tusk.\" Ekadanta came riding on a very small mouse. \"That was me!\" said Mooshika proudly.</p>\n<p>Madasura looked at the mighty god and felt his courage melt away. He gave up, and Ekadanta forgave him.</p>\n<p class=\"lesson\"><b>The lesson:</b> Pride makes us dizzy, and we lose control. Staying humble keeps our feet on the ground.</p>\n<p class=\"ask\"><b>Ask your child:</b> When you win a game, how can you be happy without bragging?</p>",
-    "scene": "Ganesha with one tusk riding a small grey-brown mouse with a golden scarf; in front of them a huge red giant with puffed-out chest, wobbling dizzily and looking surprised as his crown slips sideways; swirling stars around his head.",
-    "ratio": "",
-    "alt": "Ganesha with one tusk rides a small mouse. A red giant wobbles dizzily as his crown slips."
+    "alt": "Ganesha with one tusk rides a small mouse. A red giant wobbles dizzily as his crown slips.",
+    "img": "images/mooshika/n2.jpg"
    },
    {
     "label": "Night 3",
     "chip": "Mahodara · Confusion",
     "title": "The \"I'm so mixed up\" asura",
     "html": "<p>\"Moha,\" said Mooshika, \"is the feeling of being so muddled that you cannot tell right from wrong. It is like mistaking a shadow for a monster.\"</p>\n<p>Mohasura became the king of the asuras. His mind was so confused that he went about troubling everyone in the three worlds. The gods went to Surya, the Sun, who said, \"Pray to Mahodara, the one with a great big belly.\"</p>\n<p>Mahodara arrived riding Mooshika. (\"Me again!\" said Mooshika.) Vishnu spoke gently to Mohasura: \"Give up this fight.\" Mohasura listened, bowed, and became Mahodara's devotee. Mahodara asked him to return heaven to the gods, and he did.</p>\n<p class=\"lesson\"><b>The lesson:</b> When your mind is muddled, ask someone wise and really listen. Confusion clears like fog when the sun comes out.</p>\n<p class=\"ask\"><b>Ask your child:</b> Have you ever been so mixed up you didn't know what to do? Who helped you?</p>",
-    "scene": "Ganesha with a big round belly riding a small mouse with a golden scarf; in front of them a giant blue figure with swirly spiral eyes and a puzzled face, surrounded by floating question marks and fog that is starting to clear in golden sunlight.",
-    "ratio": "",
-    "alt": "Ganesha with a big round belly rides a small mouse. A blue giant with spiral eyes stands in clearing fog."
+    "alt": "Ganesha with a big round belly rides a small mouse. A blue giant with spiral eyes stands in clearing fog.",
+    "img": "images/mooshika/n3.jpg"
    },
    {
     "label": "Night 4",
@@ -248,6 +258,257 @@ window.STORIES=[
   ],
   "end": "<section aria-labelledby=\"chart-h\" class=\"box\">\n<h3 id=\"chart-h\">The eight feelings</h3>\n<div class=\"tablewrap\">\n<table>\n<thead><tr><th>Night</th><th>Ganesha as</th><th>The asura</th><th>The feeling</th><th>What helps</th></tr></thead>\n<tbody>\n<tr><td>1</td><td>Vakratunda</td><td>Matsarasura</td><td>Jealousy</td><td>Be thankful for what you have</td></tr>\n<tr><td>2</td><td>Ekadanta</td><td>Madasura</td><td>Pride</td><td>Stay humble</td></tr>\n<tr><td>3</td><td>Mahodara</td><td>Mohasura</td><td>Confusion</td><td>Ask someone wise and listen</td></tr>\n<tr><td>4</td><td>Gajanana</td><td>Lobhasura</td><td>Greed</td><td>Share</td></tr>\n<tr><td>5</td><td>Lambodara</td><td>Krodhasura</td><td>Anger</td><td>Cool down in a big, calm space</td></tr>\n<tr><td>6</td><td>Vikata</td><td>Kamasura</td><td>Endless wanting</td><td>Find calm inside</td></tr>\n<tr><td>7</td><td>Vighnaraja</td><td>Mamasura</td><td>\"Mine!\"</td><td>Make room for friends</td></tr>\n<tr><td>8</td><td>Dhumravarna</td><td>Ahamkarasura</td><td>Ego</td><td>Keep listening and learning</td></tr>\n</tbody>\n</table>\n</div>\n</section><section aria-label=\"Closing mantra\" class=\"mantra\">\n<p class=\"tag\">Say it together before sleep</p>\n<p class=\"sa\" lang=\"sa\">ॐ गं गणपतये नमः</p>\n<p class=\"tr\">Om Gam Ganapataye Namah</p>\n<p class=\"mean\">Hello to Ganesha, who helps us with our big feelings.</p>\n</section>",
   "charsheet": "Mooshika: a small, round, friendly grey-brown mouse with big pink ears, bright black eyes, a tiny golden scarf and a long curly tail. Anu: a 7-year-old child with short dark hair, a yellow kurta, big curious eyes and a kind face. Ganesha: a gentle, smiling elephant-headed god with large ears, a curved trunk, one tusk, a golden crown, a saffron dhoti and four arms, drawn with warmth and respect. Asuras: big, grumpy, slightly silly-looking giants, each in one colour that matches their feeling. Never scary, with no weapons shown and no blood.",
-  "style": "Soft watercolor children's picture-book illustration, warm golden and saffron palette, gentle friendly expressions, rounded shapes, nothing frightening, full colour, square image. Do not copy any particular publisher's or artist's style."
+  "style": "Soft watercolor children's picture-book illustration, warm golden and saffron palette, gentle friendly expressions, rounded shapes, nothing frightening, full colour, square image. Do not copy any particular publisher's or artist's style.",
+  "sources": [
+   {
+    "title": "Mooshika's Eight Nights",
+    "note": "A bedtime story retold for children, following Amar Chitra Katha's account of the eight avatars of Ganesha. Mooshika, Anu and Ria are characters of the retelling."
+   }
+  ]
+ },
+ {
+  "id": "ayyappa-18",
+  "kind": "Ayyappa",
+  "source": "Ayyappa · Sabarimala",
+  "title": "Manikandan and the Eighteen Steps",
+  "tagline": "What the eighteen golden steps teach us",
+  "ages": "Ages 5 to 7",
+  "cover": null,
+  "intro": "The story of the little prince Manikandan, who became Lord Ayyappa, and of the eighteen golden steps that pilgrims climb at Sabarimala. Each step stands for something we can leave behind to reach a calm and kind heart. Different families tell this story with small differences, so ask an elder for their version too.",
+  "parts": [
+   {
+    "label": "Part 1",
+    "chip": "Pampa river",
+    "title": "The baby by the river",
+    "html": "<p>Long ago, in a kingdom called Pandalam, lived a kind king named Rajasekhara. He had everything a king could want, except a child to love.</p>\n<p>One day, the king was walking in the forest by the river Pampa. He heard a tiny sound. There, among the leaves, lay a baby. Around the baby's neck hung a little golden bell.</p>\n<p class=\"say\">\"What a gift!\" said the king, and his heart filled with joy. People say the baby was a blessing from Lord Shiva and Lord Vishnu.</p>\n<p>The king took the baby home and named him Manikandan, which means \"the one with a bell on his neck\".</p>\n<p class=\"lesson\"><b>The lesson:</b> A kind heart welcomes a surprise with love.</p>\n<p class=\"ask\"><b>Ask your child:</b> Who welcomed you into your family with a big, happy heart?</p>\n<p class=\"note\"><b>From the tradition:</b> the king found the baby on the banks of the Pamba and named him for the bell.</p>",
+    "alt": "The kind King Rajasekhara of Pandalam kneels by the river Pampa at dawn and gently lifts a smiling baby wrapped in leaves, with a tiny golden bell on a thread around the baby's neck. Soft forest, birds and golden morning light.",
+    "img": "images/ayyappa-18/1.jpg"
+   },
+   {
+    "label": "Part 2",
+    "chip": "Growing up",
+    "title": "Prince Manikandan",
+    "html": "<p>Manikandan grew up as a prince. He was strong and clever, and he was very kind. He helped people in the village, and he listened to his elders.</p>\n<p>But Manikandan had a special job. A fierce lady called Mahishi was troubling people far and wide, and it was Manikandan who could end her trouble.</p>\n<p>When the time came, he went to the forest, and Mahishi's trouble came to an end. People say that she became peaceful, and that she is worshipped to this day near the temple as Malikappurathamma.</p>\n<p class=\"lesson\"><b>The lesson:</b> Strength is best used to help others.</p>\n<p class=\"ask\"><b>Ask your child:</b> How can you use your strong hands or your kind voice to help someone today?</p>\n<p class=\"note\"><b>For grown-ups:</b> some tellings have a longer adventure with the queen and a forest journey. Ask an elder to tell you their version.</p>",
+    "alt": "Young Prince Manikandan, a gentle and brave boy with a small golden bell on his neck, walks through the palace garden of Pandalam beside the smiling King Rajasekhara, while villagers wave happily. A green forest and hills show far in the background.",
+    "img": "images/ayyappa-18/2.jpg"
+   },
+   {
+    "label": "Part 3",
+    "chip": "The temple",
+    "title": "A hill, an arrow and eighteen steps",
+    "html": "<p>One day Manikandan told King Rajasekhara that his work on earth was done. The king felt very sad.</p>\n<p class=\"say\">\"Do not be sad, father,\" said Manikandan. \"Build a temple for me on a hill, and everyone can come to visit me.\"</p>\n<p>Manikandan shot an arrow high into the sky. It flew over the forest and landed on top of the Sabarimala hill.</p>\n<p class=\"say\">\"Build my temple here,\" he said. \"And make only eighteen steps, from the ground to the top.\"</p>\n<p>The king did as he was asked. The temple stands among eighteen hills, and those eighteen steps are still there today.</p>\n<p class=\"lesson\"><b>The lesson:</b> When we love someone, we keep them close in our hearts, even when they are far away.</p>\n<p class=\"ask\"><b>Ask your child:</b> What is a special place for you? Why does it feel special?</p>\n<p class=\"note\"><b>From the tradition:</b> the arrow landed at the hilltop and Manikandan asked for only eighteen steps.</p>",
+    "alt": "A boy prince with a small golden bell on his neck stands on a green hilltop at sunrise and lets a glowing golden arrow fly into the sky. The kind King Rajasekhara and villagers watch with wonder. Rings of eighteen soft green hills surround them.",
+    "img": "images/ayyappa-18/3.jpg"
+   },
+   {
+    "label": "Part 4",
+    "chip": "Steps 1 to 5",
+    "title": "The five senses",
+    "html": "<p>Today, many pilgrims travel a long way to this hill. At the end, they climb the eighteen golden steps, called the Pathinettam Padi. Each step reminds us of something inside us.</p>\n<p>The first five steps stand for our five senses.</p>\n<ul class=\"badges\"><li class=\"badge\"><strong>Eyes</strong><span>See kindness. Notice who needs help.</span></li><li class=\"badge\"><strong>Ears</strong><span>Listen to others. Hear their feelings.</span></li><li class=\"badge\"><strong>Nose</strong><span>Smell the flowers. Enjoy the little things.</span></li><li class=\"badge\"><strong>Tongue</strong><span>Speak sweetly. Eat with thanks.</span></li><li class=\"badge\"><strong>Skin</strong><span>Touch gently. Give kind hugs.</span></li></ul>\n<p>Our senses are wonderful. But sometimes they shout, \"I want that! Give me that!\" The first five steps remind us to use them gently.</p>\n<p class=\"lesson\"><b>The lesson:</b> Use your senses kindly. Do not let \"I want\" be the boss.</p>\n<p class=\"ask\"><b>Ask your child:</b> Close your eyes. What three sounds can you hear right now?</p>\n<p class=\"note\"><b>From the tradition:</b> the first five steps stand for the five senses.</p>",
+    "alt": "Golden steps climbing a green hill toward a glowing temple. On the first five steps float five small glowing symbols: an eye, an ear, a nose, a tongue and a hand. A little pilgrim child with folded hands begins to climb.",
+    "img": "images/ayyappa-18/4.jpg"
+   },
+   {
+    "label": "Part 5",
+    "chip": "Steps 6 to 13",
+    "title": "The eight big feelings",
+    "html": "<p>The next eight steps stand for eight big feelings. Everyone has them, even grown-ups. Some of them may sound like the feelings in Mooshika's Eight Nights.</p>\n<ul class=\"badges\"><li class=\"badge\"><strong>Wanting</strong><span>\"I want it now!\"</span></li><li class=\"badge\"><strong>Anger</strong><span>A little spark that grows into a big fire.</span></li><li class=\"badge\"><strong>Greed</strong><span>Wanting more and more.</span></li><li class=\"badge\"><strong>Clinging</strong><span>Holding on too tight.</span></li><li class=\"badge\"><strong>Pride</strong><span>\"I am better than you.\"</span></li><li class=\"badge\"><strong>\"I must win\"</strong><span>Needing to beat everyone.</span></li><li class=\"badge\"><strong>Jealousy</strong><span>\"Why do they have more?\"</span></li><li class=\"badge\"><strong>Boasting</strong><span>Showing off to look big.</span></li></ul>\n<p>With each step, the pilgrim puts one feeling down. The feelings are not bad. We just do not want them to be the boss.</p>\n<p class=\"lesson\"><b>The lesson:</b> Notice a big feeling, put it down, and take the next step.</p>\n<p class=\"ask\"><b>Ask your child:</b> Which feeling visited you today? Can you leave it on the step and walk on?</p>\n<p class=\"note\"><b>From the tradition:</b> the next eight steps stand for the ashtaragas. Books use slightly different names, so this retelling uses simple words.</p>",
+    "alt": "A little pilgrim child climbs eight golden steps. On each step sits a small, round, friendly cloud-like creature in its own colour, each looking a bit grumpy or silly, being gently left behind as the child smiles and keeps climbing. Not scary.",
+    "img": "images/ayyappa-18/5.jpg"
+   },
+   {
+    "label": "Part 6",
+    "chip": "Steps 14 to 16",
+    "title": "Three ways of being",
+    "html": "<p>The next three steps stand for three ways of being. We have all three inside us.</p>\n<ul class=\"badges\"><li class=\"badge\"><strong>Calm and clear</strong><span>Like a steady lamp. Good for thinking.</span></li><li class=\"badge\"><strong>Busy and restless</strong><span>Like a flickering flame. Good for doing, but hard to rest.</span></li><li class=\"badge\"><strong>Sleepy and heavy</strong><span>Like a dim lamp. Good for resting, but not all day.</span></li></ul>\n<p>None of them is bad. The steps remind us to notice which one is in charge, and to choose calm when we need to think.</p>\n<p class=\"lesson\"><b>The lesson:</b> Notice how you feel, and choose calm.</p>\n<p class=\"ask\"><b>Ask your child:</b> Are you a steady lamp, a busy flame or a sleepy glow right now?</p>\n<p class=\"note\"><b>From the tradition:</b> these steps stand for the three gunas: sattva, rajas and tamas.</p>",
+    "alt": "Three golden steps on a hillside, each with an oil lamp: a bright steady lamp, a flickering busy flame and a dim sleepy glow. A child pilgrim stands near the first one with a peaceful smile.",
+    "img": "images/ayyappa-18/6.jpg"
+   },
+   {
+    "label": "Part 7",
+    "chip": "Steps 17 and 18",
+    "title": "Knowing and not knowing",
+    "html": "<p>The last two steps stand for knowing and not knowing.</p>\n<p>We learn so many things. But there is always more that we do not know yet. A wise person keeps learning, and stays humble, which means they never think they know everything.</p>\n<p class=\"say\">\"The more I learn,\" said the little pilgrim, \"the more I see how much there is to wonder about.\"</p>\n<p class=\"lesson\"><b>The lesson:</b> The more we learn, the kinder and humbler we become.</p>\n<p class=\"ask\"><b>Ask your child:</b> What are you learning right now? What do you wonder about?</p>\n<p class=\"note\"><b>From the tradition:</b> the last two steps stand for vidya (knowledge) and avidya (ignorance). Other tellings give more meanings, such as the eighteen hill deities.</p>",
+    "alt": "The last two golden steps at sunrise. On one step rests a softly glowing open book. On the other floats a friendly little cloud with a question mark. A child pilgrim stands between them with folded hands and a curious smile.",
+    "img": "images/ayyappa-18/7.jpg"
+   },
+   {
+    "label": "Part 8",
+    "chip": "At the top",
+    "title": "Swamiye Saranam Ayyappa",
+    "html": "<p>Before climbing the steps, pilgrims get ready for forty-one days. They live simply, pray every day and wear plain dark clothes. They carry a small bundle on their heads, called the irumudi, and they climb with the right foot first.</p>\n<p>As they climb, they sing out together: <b>\"Swamiye Saranam Ayyappa!\"</b> It means \"Lord, I come to you for shelter, Ayyappa.\"</p>\n<p>At the top, the little pilgrim stood before Lord Ayyappa with folded hands. There were no heavy feelings left to carry. The pilgrim felt light, calm and happy.</p>\n<p>And Manikandan, the prince with the little golden bell, smiled.</p>\n<p>The end.</p>\n<p class=\"lesson\"><b>The lesson:</b> Put down the heavy feelings step by step, and you arrive with a light heart.</p>\n<p class=\"ask\"><b>Ask your child:</b> What would you like to put down today to feel light?</p>\n<p class=\"note\"><b>From the tradition:</b> pilgrims carrying the irumudi, after a forty-one day vow, climb the eighteen steps.</p>",
+    "alt": "A joyful little pilgrim in plain dark clothes with a small bundle on the head stands at the top of eighteen golden steps with folded hands, before a glowing temple doorway. Other pilgrims smile behind. Warm golden light and a calm, happy mood.",
+    "img": "images/ayyappa-18/8.jpg"
+   }
+  ],
+  "end": "<div class=\"moral\"><p class=\"tag\">Moral</p><p>The eighteen steps teach us to climb up out of our big feelings, one step at a time, and to arrive with a calm, kind heart.</p></div>\n<div class=\"row2\">\n<div class=\"box\"><p class=\"ref\">Say it together</p><div class=\"mantra\" style=\"margin:0\"><p class=\"sa\" lang=\"sa\">स्वामिये शरणं अय्यप्पा</p><p class=\"tr\">Swamiye Saranam Ayyappa</p><p class=\"mean\">Lord, I come to you for shelter.</p></div></div>\n<div class=\"box\"><h3>Talk about it</h3><ol class=\"qs\"><li>What did the five senses steps teach us?</li><li>Which of the eight big feelings is the hardest for you? How can you put it down?</li><li>How is a calm lamp different from a busy flame?</li><li>Why do you think the temple has so many steps to climb?</li></ol></div>\n</div>\n<div class=\"box\"><h3>The eighteen steps</h3><div class=\"tablewrap\"><table><thead><tr><th>Steps</th><th>They stand for</th><th>What we practise</th></tr></thead><tbody>\n<tr><td>1 to 5</td><td>The five senses</td><td>Use them kindly</td></tr>\n<tr><td>6 to 13</td><td>Eight big feelings</td><td>Notice them and put them down</td></tr>\n<tr><td>14 to 16</td><td>Three ways of being</td><td>Choose calm</td></tr>\n<tr><td>17 and 18</td><td>Knowing and not knowing</td><td>Keep learning and stay humble</td></tr>\n</tbody></table></div></div>\n<div class=\"box\"><h3>Try it today</h3><div class=\"checks\">\n<div class=\"check\"><span>Use a sense kindly: listen closely to someone.</span></div>\n<div class=\"check\"><span>Notice a big feeling and say its name out loud.</span></div>\n<div class=\"check\"><span>Take three slow breaths to be a steady lamp.</span></div>\n<div class=\"check\"><span>Ask a question about something you wonder about.</span></div>\n</div></div>",
+  "charsheet": "Manikandan (Ayyappa): a gentle, brave boy-prince with dark wavy hair and a small golden bell on a thread around his neck, in a simple saffron dhoti and a small golden crown. King Rajasekhara: a kind middle-aged king with a white moustache, a golden crown and red-and-white royal clothes. The little pilgrim: a child with short dark hair in a plain black dhoti and a rudraksha mala, with a small cloth bundle on the head. Everything is drawn with warmth and respect, with no fighting or scary scenes.",
+  "style": "Hand-painted watercolor Indian storybook illustration, warm gold and saffron light, soft cream paper with a thin ornamental golden border, gentle and child-friendly, no text or letters in the picture.",
+  "sources": [
+   {
+    "title": "Pathinettampadi (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Pathinettampadi",
+    "note": "What the eighteen steps stand for; the irumudikettu and the 41-day vow."
+   },
+   {
+    "title": "Sabarimala Temple (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Sabarimala_Temple",
+    "note": "The arrow, the hilltop and the request for eighteen steps."
+   },
+   {
+    "title": "Kerala Tourism: Pathinettampadi",
+    "url": "https://keralatourism.org/sabarimala/pathinettampadi",
+    "note": "The five senses, eight emotions, three qualities, knowledge and ignorance."
+   },
+   {
+    "title": "Kerala Tourism: Ayyappa temple",
+    "url": "https://keralatourism.org/sabarimala/ayyappa-temple",
+    "note": "Manikandan found as an infant by King Rajasekhara on the banks of the Pamba."
+   },
+   {
+    "title": "Kerala Tourism: Mythology",
+    "url": "https://www.keralatourism.org/sabarimala/mythology",
+    "note": "The king, the bell and the name Manikandan."
+   },
+   {
+    "title": "Onmanorama: Sabarimala Ayyappa Pilgrimage",
+    "url": "https://specials.manoramaonline.com/Onmanorama/2022/sabarimala-temple/index.html",
+    "note": "The legend of Ayyappa, the eighteen hills and the 41 days of vratham."
+   },
+   {
+    "title": "ThePrint: The religious significance of the 18 steps at Sabarimala temple",
+    "url": "https://theprint.in/theprint-essential/the-religious-significance-of-the-18-steps-at-sabarimala-temple/173206",
+    "note": "Climbing the steps as detaching from worldly desires."
+   },
+   {
+    "title": "A note on the retelling",
+    "note": "Simplified for young children. Families and books tell this legend with small differences, so ask an elder for their version too."
+   }
+  ]
+ },
+ {
+  "id": "narada-muni",
+  "kind": "Narada",
+  "source": "Bhagavata Purana · Narada",
+  "title": "Why Narada Sings Narayana",
+  "tagline": "The cheerful sage with the veena",
+  "ages": "Ages 5 to 7",
+  "cover": null,
+  "intro": "Who is Narada Muni, and why does he carry a veena and sing \"Narayana, Narayana\" all the time? This story follows him from a heavenly singer, to a little servant boy, to the cheerful sage who travels the worlds with good news. Different books tell his life with small differences, so ask an elder for their version too.",
+  "parts": [
+   {
+    "label": "Part 1",
+    "chip": "Who is he?",
+    "title": "Who is Narada Muni?",
+    "html": "<p>Have you ever seen a picture of a cheerful sage with a long musical instrument in one hand and a pair of little clappers in the other? That is Narada Muni.</p>\n<p>Narada travels everywhere. He visits the homes of the devas, the palaces of kings and the quiet forests. He carries news from one place to another, so he is called the first messenger. He also carries wise advice and beautiful songs.</p>\n<p>And whenever he arrives, you can hear him before you see him:</p>\n<p class=\"say\">\"Narayana, Narayana!\"</p>\n<p>Why does he sing this all the time? To find out, we have to go back to the days before he was Narada.</p>\n<p class=\"lesson\"><b>The lesson:</b> Some people bring good news and kind words wherever they go.</p>\n<p class=\"ask\"><b>Ask your child:</b> If you could carry one happy message to everyone, what would it be?</p>\n<p class=\"note\"><b>From the tradition:</b> Narada is called Veena-panih, \"the one who carries a veena in his hand\". In stories he announces himself by chanting \"Narayana, Narayana\".</p>",
+    "alt": "The cheerful sage Narada walks into a bright royal courtyard with a long veena in his left hand and small wooden clappers in his right, smiling widely. Kings, devas and children turn to greet him happily. Soft golden light.",
+    "img": "images/narada-muni/1.jpg"
+   },
+   {
+    "label": "Part 2",
+    "chip": "Before Narada",
+    "title": "A singer in the sky",
+    "html": "<p>Long ago, before he was Narada, he lived in the sky-world as a gandharva called Upabarhana. Gandharvas are heavenly singers, and Upabarhana had a wonderfully sweet voice.</p>\n<p>But he used his sweet voice to praise others, and he forgot to sing for Lord Vishnu, whose name is also Narayana.</p>\n<p>So it was said that he must be born on earth, as a lesson about what a song is truly for.</p>\n<p class=\"lesson\"><b>The lesson:</b> A beautiful gift is best used with a loving heart.</p>\n<p class=\"ask\"><b>Ask your child:</b> What are you good at? Who could you share it with?</p>\n<p class=\"note\"><b>From the tradition:</b> in one telling, the gandharva was cursed to be born on earth for singing the praises of the devas instead of Vishnu.</p>",
+    "alt": "Upabarhana, a young heavenly singer with a kind face and shiny golden ornaments, sings among soft pink and blue clouds. Other gandharvas and apsaras listen around him. Far away a gentle glowing figure of Vishnu watches quietly. Dreamy and bright.",
+    "img": "images/narada-muni/2.jpg"
+   },
+   {
+    "label": "Part 3",
+    "chip": "On earth",
+    "title": "The boy who served",
+    "html": "<p>On earth, the gandharva was born as a little boy. His mother was a maidservant who worked in the home of some wise sages. The family was not rich, and the boy did not go to a fancy school.</p>\n<p>When the rainy season came, the sages stayed in one place to pray and study. The little boy helped them every day. He fetched water, swept the floor and did what he was asked, quietly and with a smile.</p>\n<p>He also listened. He heard their stories and songs about Narayana. The sages were pleased with him, and they shared their blessed food with him. Slowly, the boy's heart became calm and bright.</p>\n<p class=\"lesson\"><b>The lesson:</b> Kind service and good company make the heart bright.</p>\n<p class=\"ask\"><b>Ask your child:</b> How do you help at home? How does it feel inside?</p>\n<p class=\"note\"><b>From the tradition:</b> in the Bhagavata Purana, Narada tells Vyasa that he was the son of a maidservant who served sages. They gave him prasada (blessed food).</p>",
+    "alt": "A small barefoot village boy in a simple cloth carries a pot of water and smiles shyly, in a peaceful forest hut where wise sages sit in a circle and pray. The sages look at the boy kindly. Rain clouds outside, warm lamplight inside.",
+    "img": "images/narada-muni/3.jpg"
+   },
+   {
+    "label": "Part 4",
+    "chip": "The vision",
+    "title": "Looking for Narayana",
+    "html": "<p>When the boy grew a little older, one wish filled his heart: \"I want to see Narayana!\"</p>\n<p>He walked a long way, through villages and forests. At last he sat down under a quiet tree by a pond, closed his eyes and thought only of Narayana.</p>\n<p>Suddenly a glow filled his heart, and there stood Narayana, smiling at him with kind eyes! The boy was so happy that tears ran down his cheeks.</p>\n<p>Then the picture faded. The boy tried so hard to see it again, but he could not. Then he heard a gentle voice:</p>\n<p class=\"say\">\"Dear child, you will not see me like this again in this life. I showed you just once so that your love for me would grow and grow. Keep me in your heart, and sing my name.\"</p>\n<p class=\"lesson\"><b>The lesson:</b> We can keep someone close in our heart by remembering them with love.</p>\n<p class=\"ask\"><b>Ask your child:</b> Who do you think of when they are far away?</p>\n<p class=\"note\"><b>For grown-ups:</b> the Bhagavata Purana tells this part with a few more events, which are left out here to keep the story gentle.</p>",
+    "alt": "A small village boy sits cross-legged with closed eyes under a big peaceful tree beside a lotus pond at dawn. In a soft golden glow in front of him appears a gentle, smiling Vishnu (Narayana) with blue skin, a yellow dhoti and a crown. Tears of joy shine on the boy's cheeks.",
+    "img": "images/narada-muni/4.jpg"
+   },
+   {
+    "label": "Part 5",
+    "chip": "Becoming Narada",
+    "title": "Singing the name",
+    "html": "<p>The boy did what Narayana had asked. He walked and he sang. He did not feel lonely, because every time he said \"Narayana\", he felt as if Narayana were right beside him, smiling.</p>\n<p>He lived like this, happy and peaceful, for the rest of that life. In his next life, something wonderful happened. He was born as a son of Lord Brahma, the creator. This time, his name was Narada.</p>\n<p>Now he had a veena, and his veena sang only for Narayana. His veena is often called Mahati. In his other hand he carries a pair of little clappers, called khartal, to keep the rhythm.</p>\n<p class=\"lesson\"><b>The lesson:</b> A name said with love can stay with you all through your life.</p>\n<p class=\"ask\"><b>Ask your child:</b> Is there a song or a word that makes you feel safe and happy?</p>\n<p class=\"note\"><b>For grown-ups:</b> many people say \"tamboora\", and in popular pictures the instrument can look like one. In the texts and old pictures, Narada's instrument is the veena, often named Mahati, with khartal in the other hand.</p>",
+    "alt": "The sage Narada as a cheerful young sage with a topknot, a white dhoti and shawl, a rudraksha mala and a Vaishnava tilak, holding a long veena and small wooden clappers, sits on a soft cloud near the creator Brahma. He smiles with closed eyes, and golden musical notes float around him.",
+    "img": "images/narada-muni/5.jpg"
+   },
+   {
+    "label": "Part 6",
+    "chip": "The answer",
+    "title": "Why \"Narayana, Narayana\"?",
+    "html": "<p>So now we know why. For Narada, saying <b>Narayana</b> is like holding the hand of a dear friend.</p>\n<ul class=\"badges\"><li class=\"badge\"><strong>A hello</strong><span>He says it as he arrives, so everyone knows a friend is here.</span></li><li class=\"badge\"><strong>A reminder</strong><span>It helps him remember what matters most.</span></li><li class=\"badge\"><strong>A song of love</strong><span>Every time he says it, he thinks of Narayana with love.</span></li><li class=\"badge\"><strong>A happy habit</strong><span>He says it while he walks, plays and talks.</span></li></ul>\n<p>Narayana is another name of Lord Vishnu. Narada's veena plays along, so his music and his words are always about the same loving thing.</p>\n<p class=\"lesson\"><b>The lesson:</b> Good words, said with love, can become a happy habit.</p>\n<p class=\"ask\"><b>Ask your child:</b> What happy word could you say when you wake up?</p>\n<p class=\"note\"><b>From the tradition:</b> the Narada Bhakti Sutra, a text about loving devotion, is attributed to Narada.</p>",
+    "alt": "Narada walks along a sunny village path playing his veena. Golden musical notes float around him. Villagers, children, a cow and birds smile and listen.",
+    "img": "images/narada-muni/6.jpg"
+   },
+   {
+    "label": "Part 7",
+    "chip": "A lesson",
+    "title": "Hanuman sings",
+    "html": "<p>Even Narada had something to learn. One day, he began to feel that he was the best singer in the whole world. \"No one sings for Vishnu as sweetly as I do!\" he thought.</p>\n<p>Lord Vishnu smiled and called everyone to a little concert. Narada sang beautifully and waited to be praised. But Vishnu turned to Hanuman, who was sitting quietly at the back, and asked him to sing. He even asked Narada to lend Hanuman his veena!</p>\n<p>Hanuman sang about Lord Rama. He was so full of love that the floor itself began to melt, and Narada's veena sank into it. Narada tried to pull his veena out, but it was stuck. Vishnu smiled and asked Hanuman to sing again. Hanuman did, and Narada could lift his veena.</p>\n<p>Narada felt shy. He saw that love matters more than a perfect voice. He said sorry to Hanuman, and Hanuman forgave him happily.</p>\n<p class=\"lesson\"><b>The lesson:</b> Love matters more than being the best.</p>\n<p class=\"ask\"><b>Ask your child:</b> Have you ever learned something from someone smaller or quieter than you?</p>\n<p class=\"note\"><b>From the tradition:</b> this story is told in a few ways. This retelling follows the Amar Chitra Katha version, \"Hanuman Humbles Narada\".</p>",
+    "alt": "A friendly Hanuman with golden-brown fur, a red-saffron cloth and a tail sits and sings with closed eyes, holding Narada's veena. Narada stands beside him looking surprised and shy. The floor under the veena looks soft and glowing like melted gold. Vishnu smiles in the background.",
+    "img": "images/narada-muni/7.jpg"
+   },
+   {
+    "label": "Part 8",
+    "chip": "Narada today",
+    "title": "A messenger for good",
+    "html": "<p>After that, Narada travelled even more happily, with a lighter heart. He carried news, stories and good advice to many people.</p>\n<p>He told King Yudhishthira the story of little Prahlada, who loved Narayana even when things were hard.</p>\n<p>He also met the sage Valmiki, who wanted to know who the best person in the world was. Narada told him about Rama, a kind and perfect person. Later Valmiki wrote the Ramayana.</p>\n<p>So the next time you hear \"Narayana, Narayana\", imagine a cheerful sage with a veena walking in, ready to share something kind.</p>\n<p>The end.</p>\n<p class=\"lesson\"><b>The lesson:</b> Sharing good stories and kind words makes the world a happier place.</p>\n<p class=\"ask\"><b>Ask your child:</b> What good story or kind word could you share with someone today?</p>\n<p class=\"note\"><b>From the tradition:</b> Narada tells Yudhishthira about Prahlada in the Mahabharata. His talk with Valmiki about Rama is told in the Ramayana tradition.</p>",
+    "alt": "Narada sits under a tree and tells a story to Valmiki, an old sage with a long white beard and a simple robe, who listens with folded hands. Behind them, small glowing pictures of Rama and of little Prahlada float in the air like thought bubbles. Warm evening light, a peaceful forest ashram.",
+    "img": "images/narada-muni/8.jpg"
+   }
+  ],
+  "end": "<div class=\"moral\"><p class=\"tag\">Moral</p><p>Narada sings the name of Narayana because it keeps his heart close to the one he loves. A kind word said with love, again and again, becomes a happy habit.</p></div>\n<div class=\"row2\">\n<div class=\"box\"><p class=\"ref\">Say it together</p><div class=\"mantra\" style=\"margin:0\"><p class=\"sa\" lang=\"sa\">ॐ नमो नारायणाय</p><p class=\"tr\">Om Namo Narayanaya</p><p class=\"mean\">I bow to Narayana.</p></div></div>\n<div class=\"box\"><h3>Talk about it</h3><ol class=\"qs\"><li>Who is Narada, and what does he carry?</li><li>What did the little boy do to learn about Narayana?</li><li>Why does Narada say \"Narayana, Narayana\"?</li><li>What did Narada learn from Hanuman?</li></ol></div>\n</div>\n<div class=\"box\"><h3>Narada at a glance</h3><div class=\"tablewrap\"><table><thead><tr><th>Thing</th><th>What it tells us</th></tr></thead><tbody>\n<tr><td>Veena (Mahati)</td><td>He makes music for Narayana</td></tr>\n<tr><td>Khartal</td><td>The little clappers that keep the rhythm</td></tr>\n<tr><td>\"Narayana, Narayana\"</td><td>A hello, and a way to remember with love</td></tr>\n<tr><td>Travelling everywhere</td><td>He is a messenger of news and good advice</td></tr>\n<tr><td>Hanuman's song</td><td>Love matters more than being the best</td></tr>\n</tbody></table></div></div>\n<div class=\"box\"><h3>Try it today</h3><div class=\"checks\">\n<div class=\"check\"><span>Say one happy word when you wake up.</span></div>\n<div class=\"check\"><span>Help someone quietly, with a smile.</span></div>\n<div class=\"check\"><span>Hum or sing a song you love.</span></div>\n<div class=\"check\"><span>Share a good story with someone.</span></div>\n</div></div>",
+  "sources": [
+   {
+    "title": "Narada (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Narada",
+    "note": "Who Narada is, the veena and khartal, and the story of Prahlada told to Yudhishthira."
+   },
+   {
+    "title": "Narada Jayanti (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/Narada_Jayanti",
+    "note": "The gandharva birth, the servant family, the prasada from the priests, and \"Narayana, Narayana\"."
+   },
+   {
+    "title": "Narada (Wikiwand)",
+    "url": "https://www.wikiwand.com/en/Narada",
+    "note": "The vision of Narayana and the reason it was shown only once."
+   },
+   {
+    "title": "Srimad Bhagavatam 1.5.23 (Vedabase)",
+    "url": "https://vedabase.io/en/library/sb/1/5/23/",
+    "note": "Narada tells Vyasa he was a maidservant's son serving the sages."
+   },
+   {
+    "title": "Srimad Bhagavatam 7.15.73 (Vedabase)",
+    "url": "https://vedabase.io/en/library/sb/7/15/73/",
+    "note": "Narada says he was born as the son of Brahma in his next life."
+   },
+   {
+    "title": "Devarshi Narada (Drik Panchang)",
+    "url": "https://www.drikpanchang.com/hindu-gods/trimurti/lord-vishnu/avatara/twenty-four/devarshi-narada/info/devarshi-narada.html",
+    "note": "Narada with a veena and khartal, always chanting Narayana."
+   },
+   {
+    "title": "Hanuman Humbles Narada (Amar Chitra Katha)",
+    "url": "https://www.amarchitrakatha.com/?p=22972",
+    "note": "The story of Hanuman's song and Narada's veena."
+   },
+   {
+    "title": "Narada Muni (Adiveda)",
+    "url": "https://adiveda.substack.com/p/narada-muni",
+    "note": "Narada and Valmiki, and the mantra \"Om Namo Narayanaya\"."
+   },
+   {
+    "title": "A note on the retelling",
+    "note": "Simplified for young children. The Puranas tell Narada's life with more events, and the pride story has more than one version, so ask an elder for theirs too."
+   }
+  ],
+  "charsheet": "Narada Muni: a cheerful, fair-skinned sage with a neat topknot, a warm wide smile, a white dhoti and shawl, a rudraksha mala and a Vaishnava tilak on the forehead, holding a long veena (Mahati) in the left hand and small wooden khartal clappers in the right. The little boy: a small, barefoot village child with short dark hair and a simple cloth, with kind bright eyes. Vishnu (Narayana): a gentle, smiling, blue-skinned Vishnu with four arms holding a conch, a discus, a mace and a lotus, a yellow dhoti and a golden crown. Hanuman: a friendly golden-brown vanara with a saffron-red cloth and a long tail. Everything is drawn with warmth and respect, with no fighting or scary scenes.",
+  "style": "Hand-painted watercolor Indian storybook illustration, warm gold and saffron light, soft cream paper with a thin ornamental golden border, gentle and child-friendly, no text or letters in the picture."
  }
 ];
